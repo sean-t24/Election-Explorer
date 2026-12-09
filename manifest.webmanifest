@@ -1,6 +1,6 @@
 {
-  "name": "Ireland Election Explorer",
-  "short_name": "Elections",
+  "name": "Céad Rogha: Irish elections, count by count",
+  "short_name": "Céad Rogha",
   "description": "Every count from the latest Dáil, Stormont and council elections, with polls, party analysis and what-if models.",
   "start_url": "./",
   "scope": "./",

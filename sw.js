@@ -1,6 +1,6 @@
 // Offline support. The page is fetched fresh when there's signal (so updates show up),
 // and served from the phone's cache when there isn't.
-const CACHE = "elections-v1";
+const CACHE = "cead-rogha-v2";
 const CORE = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
